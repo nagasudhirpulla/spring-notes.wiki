@@ -1,6 +1,6 @@
 # Spring Notes
 
-Main Concepts - Inversion of Control (IOC), Dependency Injection (DI), Event handling, Aspect Oriented Programming (AOP)
+**Main Concepts** - Inversion of Control (IOC), Dependency Injection (DI), Event handling, Aspect Oriented Programming (AOP)
 
 ## JavaBean
 * A JavaBean is just a standard
