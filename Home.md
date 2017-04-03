@@ -29,7 +29,7 @@ Inside the spring xml, while declaring the beans, we can initialize bean propert
   <property name="type" value="good"/>
 </bean>
 ```
-This will work only if the bean deceleration class has a setter inside it
+This will work only if the bean deceleration class has a **setter** inside it
 
 To use **constructor initialization** in spring xml where the bean class has a constructor
 ``` xml
@@ -299,7 +299,7 @@ An object implementing a BeanFactoryPostProcessor interface overrides **postProc
 ```
 
 ### Assigning properties to bean properties using .properties files instead of hard coding the properties
-An application of bean factory post processor is the use of PropertyPlaceHolderConfigurer that is a spring provided bean factory post processor that reads the .properties file and replaces the spring xml ${...} property values
+An application of bean factory post processor is the use of PropertyPlaceHolderConfigurer that is a **spring provided bean factory post processor** that reads the .properties file and replaces the spring xml ${...} property values
 
 _pointsconfig.properties_ file
 ``` 
@@ -480,7 +480,7 @@ Components of Event
 
 We can implement application event listener by implementing the **ApplicationListener** class and get the event info in the **onApplicationEvent** method of the class
 
-To create a custom spring event, extend the ApplicationEvent class
+To create a custom spring event, extend the **ApplicationEvent** class
 
 To publish an event from the bean class, make the bean class implement the ApplicationEventPublisherAware class and override the ``` public void setApplicationEventPublisher (ApplicationEventPublisher publisher) ``` to get the handle to publisher object. Using this object we can publish the event using the ```publisher.publishEvent(...)``` method
 
