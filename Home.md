@@ -3,6 +3,14 @@
 
 **Main Concepts** - Inversion of Control (IOC), Dependency Injection (DI), Event handling, Aspect Oriented Programming (AOP)
 
+### Inversion of Control (IOC)
+Since the framework is creating and managing the beans for us, we have the transferred the control of managing the beans to the framework. So Inversion of Control happens by using spring framework.
+
+By doing Dependency Injection (IOC) via spring xml and other ways, we are injecting via spring instead of us hardcoding them in our main programs. So dependency injection (DI) is also an Inversion of Control
+
+### Spring Modules Overview
+![https://www.tutorialspoint.com/spring/images/spring_architecture.png](https://www.tutorialspoint.com/spring/images/spring_architecture.png)
+
 ## JavaBean
 * A JavaBean is just a standard
 * All properties private (use getters/setters)
