@@ -8,8 +8,11 @@ Since the framework is creating and managing the beans for us, we have the trans
 
 By doing Dependency Injection (IOC) via spring xml and other ways, we are injecting via spring instead of us hardcoding them in our main programs. So dependency injection (DI) is also an Inversion of Control
 
-### Spring Modules Overview
+### Spring Modules Overview (Spring Architecture)
 ![https://www.tutorialspoint.com/spring/images/spring_architecture.png](https://www.tutorialspoint.com/spring/images/spring_architecture.png)
+
+### Spring IOC mechanism of creating Beans
+![https://www.tutorialspoint.com/spring/images/spring_ioc_container.jpg](https://www.tutorialspoint.com/spring/images/spring_ioc_container.jpg)
 
 ## JavaBean
 * A JavaBean is just a standard
