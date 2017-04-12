@@ -1,0 +1,1 @@
+[Application, request, session and page scopes in servlets and JSPs](http://www.javajee.com/application-request-session-and-page-scopes-in-servlets-and-jsps)
